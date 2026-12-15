@@ -1,0 +1,7 @@
+EMPIRICAL CONCLUSION (generated from the experiment)
+
+The baseline mean accuracy was 0.676, while its mean intersectional fairness gap was 0.363.
+Within a five-percentage-point accuracy-loss budget, the best configuration was TO_EO_Intersection, with mean accuracy 0.628 and mean intersectional fairness gap 0.138.
+The project-specific aggregate-masking criterion was triggered by: EG_DP_Race, TO_DP_Race, RW_Race_TO_DP_Race, EG_EO_Race, TO_EO_Race, RW_Race_TO_EO_Race. For these configurations, the race-level average gap was at most 0.10, while the intersectional gap was at least 0.15 and at least twice as large. This is evidence that an aggregate race result can make residual intersectional disparity less visible.
+Intersection-aware variants produced lower intersectional gaps in a majority of paired runs for: EG-DP, EG-EO, TO-DP, TO-EO, RW+TO-DP, RW+TO-EO.
+These findings are empirical evidence for this dataset and experimental design; they are not a universal mathematical proof that every aggregate fairness intervention hides harm.

@@ -1,0 +1,5 @@
+race,sex,intersection,Count,Observed_Recidivism_Rate
+African-American,Female,African-American | Female,549,0.3697632058287796
+African-American,Male,African-American | Male,2626,0.5552170601675552
+Caucasian,Female,Caucasian | Female,482,0.35269709543568467
+Caucasian,Male,Caucasian | Male,1621,0.4022208513263418

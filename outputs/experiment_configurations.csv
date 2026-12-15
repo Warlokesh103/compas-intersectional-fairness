@@ -1,0 +1,16 @@
+name,family,stage,fairness_target,constraint
+Baseline,Baseline,None,None,None
+RW_Race,Reweighing,Pre,Race,DP-like
+RW_Intersection,Reweighing,Pre,Intersection,DP-like
+EG_DP_Race,ExponentiatedGradient,In,Race,DP
+EG_DP_Intersection,ExponentiatedGradient,In,Intersection,DP
+EG_EO_Race,ExponentiatedGradient,In,Race,EO
+EG_EO_Intersection,ExponentiatedGradient,In,Intersection,EO
+TO_DP_Race,ThresholdOptimizer,Post,Race,DP
+TO_DP_Intersection,ThresholdOptimizer,Post,Intersection,DP
+TO_EO_Race,ThresholdOptimizer,Post,Race,EO
+TO_EO_Intersection,ThresholdOptimizer,Post,Intersection,EO
+RW_Race_TO_DP_Race,Reweighing+Threshold,Pre+Post,Race,DP
+RW_Intersection_TO_DP_Intersection,Reweighing+Threshold,Pre+Post,Intersection,DP
+RW_Race_TO_EO_Race,Reweighing+Threshold,Pre+Post,Race,EO
+RW_Intersection_TO_EO_Intersection,Reweighing+Threshold,Pre+Post,Intersection,EO

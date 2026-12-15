@@ -1,0 +1,45 @@
+{
+  "clean_dataset_rows": 5278,
+  "completed_configuration_count": 15,
+  "completed_result_rows": 75,
+  "completed_seed_count": 5,
+  "completed_subgroup_rows": 600,
+  "configuration_count": 15,
+  "data_sha256": "c451db85908b2f7fef1d83203bedf6b71ecda0d5af468d82ae62178f91d0cc7d",
+  "duration_seconds": 36.515001,
+  "environment": {
+    "fairlearn": "0.13.0",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "platform": "Linux-4.4.0-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]",
+    "python_implementation": "CPython",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.15.3"
+  },
+  "execution_finished_utc": "2026-07-20T17:42:50.442405+00:00",
+  "execution_started_utc": "2026-07-20T17:42:13.905572+00:00",
+  "generated_figures": {
+    "accuracy_vs_intersection_gap": "figures/accuracy_vs_intersection_gap.png",
+    "intersection_gap_across_seeds": "figures/intersection_gap_across_seeds.png",
+    "race_gap_vs_intersection_gap": "figures/race_gap_vs_intersection_gap.png",
+    "subgroup_counts": "figures/subgroup_counts.png",
+    "subgroup_fpr_baseline_vs_best": "figures/subgroup_fpr_baseline_vs_best.png"
+  },
+  "paths": {
+    "data": "data/compas-scores-two-years.csv",
+    "figure_dir": "figures",
+    "output": "outputs",
+    "project_root": "."
+  },
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seed_count": 5,
+  "status": "completed"
+}
